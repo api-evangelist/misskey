@@ -117,7 +117,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Misskey Agentic Access](https://apis.io/agentic-access/misskey/misskey-agentic-access/)
 
-#### JSON Schema (71)
+#### JSON Schema (91)
 
 The data models the API reads and writes.
 
@@ -137,16 +137,16 @@ The data models the API reads and writes.
 - [ChatRoomInvitation](https://apis.io/schemas/misskey/misskey-chatroominvitation/)
 - [ChatRoomMembership](https://apis.io/schemas/misskey/misskey-chatroommembership/)
 - [Clip](https://apis.io/schemas/misskey/misskey-clip/)
+- [DriveFile](https://apis.io/schemas/misskey/misskey-drive-file/)
+- [DriveFolder](https://apis.io/schemas/misskey/misskey-drive-folder/)
 - [DriveFile](https://apis.io/schemas/misskey/misskey-drivefile/)
 - [DriveFolder](https://apis.io/schemas/misskey/misskey-drivefolder/)
+- [EmojiDetailed](https://apis.io/schemas/misskey/misskey-emoji-detailed/)
+- [EmojiDetailedAdmin](https://apis.io/schemas/misskey/misskey-emoji-detailed-admin/)
+- [EmojiSimple](https://apis.io/schemas/misskey/misskey-emoji-simple/)
 - [EmojiDetailed](https://apis.io/schemas/misskey/misskey-emojidetailed/)
 - [EmojiDetailedAdmin](https://apis.io/schemas/misskey/misskey-emojidetailedadmin/)
-- [EmojiSimple](https://apis.io/schemas/misskey/misskey-emojisimple/)
-- [Error](https://apis.io/schemas/misskey/misskey-error/)
-- [FederationInstance](https://apis.io/schemas/misskey/misskey-federationinstance/)
-- [Flash](https://apis.io/schemas/misskey/misskey-flash/)
-- [FlashLike](https://apis.io/schemas/misskey/misskey-flashlike/)
-- …and 46 more published on APIs.io
+- …and 66 more published on APIs.io
 
 #### JSON-LD (2)
 
@@ -217,11 +217,12 @@ Postman and Open Collection request collections.
 - [Misskey account Page Push API](https://apis.io/collections/misskey/open-misskey-page-push-api/)
 - …and 7 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Misskey — jsonschema rules](https://apis.io/rules/misskey/misskey-jsonschema-spectral-rules/)
+- [Misskey API Rules](https://apis.io/rules/misskey/misskey-rules/)
 
 #### Security (2)
 
@@ -261,18 +262,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 57.4 |
+| Contract quality | 64.6 |
 | Contract governance | 23.5 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 47.6 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 28.8** — agent-ready
+**Agent readiness 28.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -297,6 +298,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
